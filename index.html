@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ahmad Qothrul Ghoits — Portofolio &amp; Resume IT Support</title>
+  <meta
+    name="description"
+    content="Portofolio profesional dan CV ATS Ahmad Qothrul Ghoits — IT Support & Web Application (Depok). Berpengalaman Prakerin PT Dharma Karyatama Mulia, penanganan driver & printer jaringan, pengaturan IP LAN, serta pengembangan web PHP/JS."
+  />
+  <meta property="og:title" content="Ahmad Qothrul Ghoits — Portofolio & Resume IT Support" />
+  <meta
+    property="og:description"
+    content="Lulusan SMK Plus Pelita Nusantara (2026), Prakerin PT Dharma Karyatama Mulia. Fokus pada driver Windows, printer jaringan, IP LAN, dan pengembangan aplikasi web."
+  />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- TOP NAVIGATION BAR (Hidden on Print) -->
+  <header class="topbar no-print" id="topbar">
+    <div class="container topbar-inner">
+      <a href="#ringkasan" class="brand" id="navBrand">
+        <span class="brand-avatar" id="brandAvatar">AQ</span>
+        <span class="brand-text">
+          <strong class="brand-name" data-bind="profile.name">Ghoits</strong>
+          <span class="brand-role">IT Support &amp; Web</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Navigasi Utama" id="portfolioNav">
+        <a href="#keahlian">Keahlian</a>
+        <a href="#pengalaman">Pengalaman</a>
+        <a href="#proyek">Proyek</a>
+        <a href="#pendidikan">Pendidikan &amp; Sertifikat</a>
+        <a href="#kontak">Kontak</a>
+      </nav>
+
+      <div class="topbar-actions">
+        <button
+          type="button"
+          class="btn-icon-toggle"
+          id="btnThemeToggle"
+          title="Ganti Tema Tampilan (Gelap / Terang)"
+          aria-label="Ganti Tema Tampilan"
+        >
+          <svg class="icon-sun" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="5" />
+            <line x1="12" y1="1" x2="12" y2="3" />
+            <line x1="12" y1="21" x2="12" y2="23" />
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64" />
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78" />
+            <line x1="1" y1="12" x2="3" y2="12" />
+            <line x1="21" y1="12" x2="23" y2="12" />
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36" />
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22" />
+          </svg>
+          <svg class="icon-moon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+          </svg>
+        </button>
+
+        <div class="view-switch" role="tablist" aria-label="Mode Tampilan">
+          <button
+            type="button"
+            class="switch-btn is-active"
+            id="btnModePortfolio"
+            role="tab"
+            aria-selected="true"
+          >
+            Portofolio
+          </button>
+          <button
+            type="button"
+            class="switch-btn"
+            id="btnModeCV"
+            role="tab"
+            aria-selected="false"
+          >
+            Pratinjau CV
+          </button>
+        </div>
+
+        <button type="button" class="btn btn-primary" id="btnPrintTop">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M6 9V2h12v7" />
+            <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2" />
+            <rect x="6" y="14" width="12" height="8" />
+          </svg>
+          <span>Simpan CV (PDF)</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- VIEW 1: MODERN HUMAN-CRAFTED PORTFOLIO -->
+  <main id="portfolioView" class="portfolio-view no-print">
+    <!-- 00 / HERO SECTION -->
+    <section id="ringkasan" class="section hero-section">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-main">
+            <div class="status-pill">
+              <span class="status-dot" id="statusDot" aria-hidden="true"></span>
+              <span data-bind="profile.availability">Siap Bekerja · Penuh Waktu (Onsite / Hybrid)</span>
+            </div>
+
+            <p class="hero-kicker" data-bind="profile.role">IT Support &amp; Web Application</p>
+            <h1 class="hero-title" data-bind="profile.fullName">Ahmad Qothrul Ghoits</h1>
+
+            <h2 class="hero-headline" data-bind="profile.headline">
+              Menjaga perangkat kerja Windows, koneksi IP jaringan lokal (LAN), dan sistem operasional web berjalan stabil setiap hari.
+            </h2>
+
+            <p class="hero-summary" data-bind="profile.summary">
+              Ringkasan profesional...
+            </p>
+
+            <div class="hero-cta-row">
+              <button type="button" class="btn btn-primary btn-lg" id="btnCopyEmailHero">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="9" y="9" width="13" height="13" rx="2" ry="2" />
+                  <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" />
+                </svg>
+                <span>Salin Email</span>
+                <span class="btn-meta" data-bind="profile.email">Khusus.hasbi75@gmail.com</span>
+              </button>
+              <button type="button" class="btn btn-outline btn-lg" id="btnViewCVFromHero">
+                Buka CV Resmi (A4)
+              </button>
+              <a href="#proyek" class="btn btn-ghost">Lihat Proyek ↓</a>
+            </div>
+          </div>
+
+          <aside class="profile-card" aria-label="Ringkasan Data untuk HRD">
+            <div class="profile-card-top">
+              <div class="profile-monogram" id="cardMonogram">AQ</div>
+              <div>
+                <div class="profile-card-label">Ringkasan Kandidat</div>
+                <div class="profile-card-sub">Siap untuk wawancara &amp; tes teknis</div>
+              </div>
+            </div>
+            <dl class="spec-list" id="heroSpecList">
+              <!-- Diisi oleh app.js -->
+            </dl>
+            <div class="profile-card-foot">
+              <button type="button" class="btn-inline-copy" id="btnCopyPhoneCard">
+                Salin Nomor WA
+              </button>
+              <span class="profile-foot-sep" aria-hidden="true">·</span>
+              <button type="button" class="btn-inline-copy" id="btnPrintCard">
+                Cetak / PDF CV
+              </button>
+            </div>
+          </aside>
+        </div>
+
+        <!-- Bento Highlights Strip -->
+        <div class="highlights-grid" id="metricsStrip">
+          <!-- Diisi oleh app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 01 / KOMPETENSI TEKNIS -->
+    <section id="keahlian" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-tag">01 / Keahlian</span>
+          <h2 class="section-title">Kompetensi Teknis &amp; Kerja</h2>
+          <p class="section-desc">Kemampuan inti yang relevan untuk dukungan operasional IT harian, perangkat Windows, jaringan IP lokal, dan pengembangan web.</p>
+        </div>
+
+        <div class="skills-grid" id="skillsGrid">
+          <!-- Diisi oleh app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 / PENGALAMAN KERJA & PRAKTIK -->
+    <section id="pengalaman" class="section section-tinted">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-tag">02 / Pengalaman</span>
+          <h2 class="section-title">Pengalaman Kerja &amp; Organisasi</h2>
+          <p class="section-desc">Riwayat Praktik Kerja Lapangan (PRAKERIN) industri serta keterlibatan aktif pada tim pengembangan teknologi.</p>
+        </div>
+
+        <div class="timeline-list" id="experienceList">
+          <!-- Diisi oleh app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 / STUDI KASUS & PROYEK -->
+    <section id="proyek" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-tag">03 / Studi Kasus</span>
+          <h2 class="section-title">Proyek &amp; Implementasi Nyata</h2>
+          <p class="section-desc">Bukti nyata pengerjaan sistem web, tampilan informasi digital, serta standardisasi perangkat kerja dan jaringan lokal.</p>
+        </div>
+
+        <div class="projects-grid" id="projectsGrid">
+          <!-- Diisi oleh app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 / PENDIDIKAN & SERTIFIKASI -->
+    <section id="pendidikan" class="section section-tinted">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-tag">04 / Kualifikasi</span>
+          <h2 class="section-title">Pendidikan, Sertifikat &amp; Prestasi</h2>
+          <p class="section-desc">Rekam jejak pendidikan formal, pelatihan teknis industri, serta prestasi olahraga tingkat kabupaten hingga provinsi.</p>
+        </div>
+
+        <div class="edu-cert-grid">
+          <div class="panel-card">
+            <div class="panel-head">
+              <div class="panel-head-title">
+                <span class="panel-icon" aria-hidden="true">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M22 10v6M2 10l10-5 10 5-10 5z" />
+                    <path d="M6 12v5c3 3 9 3 12 0v-5" />
+                  </svg>
+                </span>
+                <h3 class="panel-label">Pendidikan Formal</h3>
+              </div>
+              <span class="panel-count" id="eduCountBadge">4 Jenjang</span>
+            </div>
+            <div id="educationList" class="edu-timeline"></div>
+          </div>
+
+          <div class="panel-card">
+            <div class="panel-head panel-head-wrap">
+              <div class="panel-head-title">
+                <span class="panel-icon" aria-hidden="true">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="8" r="6" />
+                    <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11" />
+                  </svg>
+                </span>
+                <h3 class="panel-label">Sertifikat &amp; Penghargaan</h3>
+              </div>
+              <div class="cert-tabs" role="tablist" aria-label="Filter Sertifikat" id="certFilterTabs">
+                <button type="button" class="cert-tab is-active" data-cert-filter="all">Semua (7)</button>
+                <button type="button" class="cert-tab" data-cert-filter="industri">Industri &amp; IT (4)</button>
+                <button type="button" class="cert-tab" data-cert-filter="prestasi">Prestasi (3)</button>
+              </div>
+            </div>
+            <div id="certificationList" class="cert-list"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05 / KONTAK HRD -->
+    <section id="kontak" class="section">
+      <div class="container">
+        <div class="contact-card">
+          <div class="contact-left">
+            <span class="section-tag">05 / Kontak Rekrutmen</span>
+            <h2 class="contact-title">Siap berkontribusi dan mengikuti proses seleksi di perusahaan Anda.</h2>
+            <p class="contact-desc">
+              Hubungi saya melalui email atau WhatsApp untuk penjadwalan wawancara, tes teknis, maupun permintaan berkas sertifikat asli.
+            </p>
+          </div>
+
+          <div class="contact-actions" id="contactActions">
+            <!-- Diisi oleh app.js -->
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- VIEW 2: PRINTABLE 1-PAGE A4 RESUME -->
+  <section id="cvView" class="cv-view" aria-label="Pratinjau Resume A4">
+    <div class="cv-toolbar no-print">
+      <div class="container cv-toolbar-inner">
+        <p class="cv-toolbar-note">
+          <strong>CV ATS 1 Halaman (A4):</strong> Rapi, terstruktur, dan siap dicetak/disimpan sebagai PDF melalui tombol di kanan.
+        </p>
+        <div class="cv-toolbar-btns">
+          <button type="button" class="btn btn-outline" id="btnBackToPortfolio">← Kembali ke Portofolio</button>
+          <button type="button" class="btn btn-primary" id="btnPrintCV">Cetak / Simpan PDF</button>
+        </div>
+      </div>
+    </div>
+
+    <article class="a4-sheet" id="a4ResumeSheet">
+      <!-- Dirender secara dinamis dari PORTFOLIO_DATA oleh app.js -->
+    </article>
+  </section>
+
+  <!-- FOOTER (Hidden on Print) -->
+  <footer class="footer no-print">
+    <div class="container footer-inner">
+      <div class="footer-left">
+        <strong data-bind="profile.fullName">Ahmad Qothrul Ghoits</strong>
+        <span>·</span>
+        <span>Depok, Jawa Barat</span>
+        <span>·</span>
+        <span>Portofolio &amp; CV Resmi (2026)</span>
+      </div>
+      <div class="footer-right">
+        <button type="button" class="btn-link" id="btnOpenEditor">
+          Sesuaikan Data CV
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- PROJECT CASE STUDY MODAL -->
+  <div class="modal-backdrop no-print" id="projectModal" hidden>
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="modal-header">
+        <div>
+          <span class="mono-label" id="modalMeta">P-01 // 2026</span>
+          <h3 class="modal-title" id="modalTitle">Judul Proyek</h3>
+        </div>
+        <button type="button" class="btn-close" id="btnCloseModal" aria-label="Tutup detail proyek">✕</button>
+      </div>
+      <div class="modal-body" id="modalBody">
+        <!-- Diisi oleh app.js -->
+      </div>
+    </div>
+  </div>
+
+  <!-- LIVE DATA EDITOR DRAWER -->
+  <aside class="editor-backdrop no-print" id="editorDrawer" hidden>
+    <div class="editor-panel" role="dialog" aria-modal="true" aria-labelledby="editorTitle">
+      <div class="editor-header">
+        <div>
+          <span class="mono-label">PERSONALISASI DATA</span>
+          <h3 id="editorTitle">Sesuaikan Data Portofolio &amp; CV</h3>
+        </div>
+        <button type="button" class="btn-close" id="btnCloseEditor" aria-label="Tutup editor">✕</button>
+      </div>
+
+      <form id="editorForm" class="editor-form">
+        <p class="editor-hint">
+          Perubahan tersimpan otomatis di browser Anda. Setelah selesai, klik <strong>Unduh data.js</strong> dan timpa file <code>js/data.js</code> agar permanen.
+        </p>
+
+        <div class="form-group">
+          <label for="edFullName">Nama Lengkap</label>
+          <input type="text" id="edFullName" required />
+        </div>
+        <div class="form-group">
+          <label for="edName">Nama Panggilan (Navbar)</label>
+          <input type="text" id="edName" required />
+        </div>
+        <div class="form-group">
+          <label for="edRole">Jabatan / Posisi Target</label>
+          <input type="text" id="edRole" required />
+        </div>
+        <div class="form-group">
+          <label for="edLocation">Kota Domisili</label>
+          <input type="text" id="edLocation" required />
+        </div>
+        <div class="form-group">
+          <label for="edAddress">Alamat Lengkap (Untuk CV)</label>
+          <input type="text" id="edAddress" />
+        </div>
+        <div class="form-row-2">
+          <div class="form-group">
+            <label for="edEmail">Email</label>
+            <input type="email" id="edEmail" required />
+          </div>
+          <div class="form-group">
+            <label for="edPhone">Nomor HP / WhatsApp</label>
+            <input type="text" id="edPhone" required />
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="edHeadline">Headline Singkat (Hero)</label>
+          <textarea id="edHeadline" rows="2"></textarea>
+        </div>
+        <div class="form-group">
+          <label for="edSummary">Ringkasan Profil (Untuk HRD)</label>
+          <textarea id="edSummary" rows="4"></textarea>
+        </div>
+
+        <hr class="form-divider" />
+        <h4 class="form-section-title">Pendidikan Terakhir</h4>
+        <div class="form-row-2">
+          <div class="form-group">
+            <label for="edEduPeriod">Tahun (mis. 2023 — 2026)</label>
+            <input type="text" id="edEduPeriod" />
+          </div>
+          <div class="form-group">
+            <label for="edEduSchool">Nama Sekolah / Kampus</label>
+            <input type="text" id="edEduSchool" />
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="edEduDegree">Jenjang / Lokasi</label>
+          <input type="text" id="edEduDegree" />
+        </div>
+        <div class="form-group">
+          <label for="edEduNotes">Catatan (Organisasi / Prestasi)</label>
+          <input type="text" id="edEduNotes" />
+        </div>
+
+        <div class="editor-footer">
+          <button type="button" class="btn btn-outline" id="btnResetData">Reset Default</button>
+          <button type="button" class="btn btn-outline" id="btnDownloadDataJs">Unduh data.js</button>
+          <button type="submit" class="btn btn-primary">Terapkan</button>
+        </div>
+      </form>
+    </div>
+  </aside>
+
+  <!-- TOAST NOTIFICATION -->
+  <div class="toast no-print" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

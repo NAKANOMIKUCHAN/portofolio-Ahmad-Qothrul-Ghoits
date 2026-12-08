@@ -1,0 +1,13 @@
+{
+  "name": "portofolio-ahmad-qothrul-ghoits",
+  "version": "1.0.0",
+  "description": "Website portofolio profesional dan resume ATS 1 halaman A4 untuk Ahmad Qothrul Ghoits (IT Support & Web Application).",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "author": "Ahmad Qothrul Ghoits"
+}
